@@ -1,0 +1,99 @@
+experiment,description,date,group,sessions,conversions,revenue
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-06,control,3777,91,7177.46
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-06,variant,3703,131,10719.84
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-07,control,3831,111,9109.41
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-07,variant,3932,108,9197.63
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-08,control,3810,95,7716.52
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-08,variant,3737,120,9833.41
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-09,control,3801,99,7422.8
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-09,variant,3789,112,9184.23
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-10,control,3890,126,9575.57
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-10,variant,3909,121,10199.15
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-11,control,3851,97,7072.55
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-11,variant,3829,137,10420.32
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-12,control,3827,95,7454.8
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-12,variant,3800,127,10262.65
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-13,control,3725,96,7427.59
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-13,variant,3704,129,10971.91
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-14,control,3859,116,9973.77
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-14,variant,3823,111,9164.09
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-15,control,3831,88,7112.13
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-15,variant,3869,117,9645.07
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-16,control,3759,109,8470.61
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-16,variant,3835,122,9061.4
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-17,control,3802,99,8441.43
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-17,variant,3656,114,10083.46
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-18,control,3827,115,9629.72
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-18,variant,3662,121,8995.77
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-19,control,3748,112,8760.45
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-19,variant,3931,141,12031.76
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-20,control,3740,88,7392.46
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-20,variant,3791,114,9361.33
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-21,control,3708,118,8940.2
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-21,variant,3928,111,9116.1
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-22,control,3884,99,7862.05
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-22,variant,3872,107,8828.99
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-23,control,3833,110,9197.42
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-23,variant,3745,122,9624.18
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-24,control,3821,127,9794.15
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-24,variant,3785,117,10006.1
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-25,control,3818,122,10543.79
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-25,variant,3857,107,8308.58
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-26,control,3850,108,8252.12
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-26,variant,3794,98,7691.28
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-27,control,3690,100,8009.91
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-27,variant,3730,109,8817.3
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-28,control,3745,104,8027.88
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-28,variant,3811,110,9190.21
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-29,control,3694,111,8056.84
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-29,variant,3851,97,7381.78
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-30,control,3810,93,7912.13
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-30,variant,3877,114,8674.98
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-31,control,3757,105,9825.57
+one_page_checkout,Replace the 3-step checkout with a single page,2025-10-31,variant,3978,131,10993.22
+one_page_checkout,Replace the 3-step checkout with a single page,2025-11-01,control,3800,128,10660.67
+one_page_checkout,Replace the 3-step checkout with a single page,2025-11-01,variant,3755,96,8204.46
+one_page_checkout,Replace the 3-step checkout with a single page,2025-11-02,control,3740,126,9190.87
+one_page_checkout,Replace the 3-step checkout with a single page,2025-11-02,variant,3812,129,10700.97
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-02,control,3182,84,7026.74
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-02,variant,3108,75,6101.04
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-03,control,3199,89,7078.67
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-03,variant,3268,76,5690.26
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-04,control,3175,88,7053.38
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-04,variant,3174,86,6492.35
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-05,control,3259,63,5042.61
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-05,variant,3221,72,5447.6
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-06,control,3187,71,5293.33
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-06,variant,3244,79,6528.86
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-07,control,3334,84,7335.55
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-07,variant,3231,87,6903.37
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-08,control,3169,72,5646.86
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-08,variant,3234,69,4757.69
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-09,control,3169,75,5964.68
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-09,variant,3171,90,7019.07
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-10,control,3217,80,6183.79
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-10,variant,3249,70,5341.9
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-11,control,3178,81,6221.01
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-11,variant,3190,85,6964.66
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-12,control,3213,78,6467.04
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-12,variant,3128,62,4924.35
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-13,control,3241,89,6803.25
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-13,variant,3233,88,6646.73
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-14,control,3203,86,7068.9
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-14,variant,3193,67,4562.29
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-15,control,3299,84,6238.01
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-15,variant,3084,73,5536.94
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-16,control,3171,77,6330.06
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-16,variant,3175,69,5541.03
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-17,control,3307,72,5403.09
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-17,variant,3225,76,5663.78
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-18,control,3134,76,5889.5
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-18,variant,3170,80,5619.47
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-19,control,3231,62,5182.62
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-19,variant,3216,82,6927.55
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-20,control,3235,95,7087.56
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-20,variant,3253,68,5008.1
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-21,control,3231,76,5831.08
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-21,variant,3145,61,4567.75
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-22,control,3126,71,5386.78
+homepage_hero_video,Autoplay video in the homepage hero banner,2025-06-22,variant,3217,75,5741.84
